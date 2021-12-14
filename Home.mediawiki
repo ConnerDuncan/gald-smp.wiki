@@ -6,7 +6,6 @@ Changes to vanilla features specifically for the smp.
 <li>Recipes</li>
 <li>Misc</li>
 </ul>
-<br/>
 
 <h2>TS tweaks</h2>
 Small changes to True Survival
@@ -14,7 +13,6 @@ Small changes to True Survival
 <li>Dragon Drops</li>
 <li>Additonal Dragonfruit Recipe</li>
 </ul>
-<br>
 
 <h2>True Survival</h2>
 <a href="https://truesurvivalmc.weebly.com/wiki.html">Wiki</a><br/>
