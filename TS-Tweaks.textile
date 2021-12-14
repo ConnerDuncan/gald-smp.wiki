@@ -1,8 +1,13 @@
+<h1>Loot chest that drops from Dragon</h1>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>- removed dragon egg (will only show up like normal now)</li>
+<li>- removed elytra</li>
+<li>+ Added leather</li>
+<li>+ Added Purpur Shackles</li>
 </ul>
+
+<h3>Purpur Shackles</h3>
+Purpur Shackles are a custom item for use with the hoofboots datapack. Equip them onto a horse to increase its jump height by 50%.
 
 <h1>Additional Dragonfruit Recipe</h1>
 Also going to clear up some confusion here. The first one does refund the egg. The second one is the additional recipe that has been added.
