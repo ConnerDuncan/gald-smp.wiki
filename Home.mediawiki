@@ -1,4 +1,4 @@
-<h3>Server Datapack</h3>
+<h2>Server Datapack</h2>
 Changes to vanilla features specifically for the smp.
 <ul>
 <li>Blocks</li>
@@ -8,7 +8,8 @@ Changes to vanilla features specifically for the smp.
 <li>Misc</li>
 </ul>
 <br/>
-<h3>TS tweaks</h3>
+
+<h2>TS tweaks</h2>
 Small changes to True Survival
 <ul>
 <li>Dragon Drops</li>
@@ -16,7 +17,7 @@ Small changes to True Survival
 </ul>
 <br/>
 
-<h3>External Datapacks</h3>
+<h2>External Datapacks</h2>
 Features added by datapacks. Some have been adjusted for the SMP.
 <ul>
 <!-- <li></li> -->
