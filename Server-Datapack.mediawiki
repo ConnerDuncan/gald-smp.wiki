@@ -1,10 +1,8 @@
-<h1>Server Datapack</h1>
 Changes to vanilla features specifically for the smp.
 <ul>
 <li>Blocks</li>
 <li>Silk Touch</li>
 <li>Recipes</li>
-<li>Items</li>
 <li>Misc</li>
 </ul>
 <hr>
@@ -56,8 +54,6 @@ In the end dimension, fire will not burn out on any type of ice blocks.
 Fire on spawners will instead be soul fire.
 <h3>TNT</h3>
 Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken, just like classic TNT.
-<h3>Jungle Temple Dispensers</h3>
-They contain poison arrows.
 <hr>
 <h1>Silk Touch</h1>
 <h3>Chorus Plant</h3>
@@ -68,3 +64,22 @@ Their current state will be saved in the item.
 Silk touching weighted pressure plates will retain their level and output strength. When placed, entities do not interact with them or change their signal. They will not change even if an entity walks on or off of it. Essentially, it acts as signal strength constant for whatever signal strength you set it to by weighing it down before silk touching it.
 <h3>Pressure Plates & Buttons</h3>
 If it is pressed when silk touched, you will get a perma-pressed item. When placed, it will stay pressed no-matter what.
+<hr>
+<h1>Recipes</h1>
+<h3>Uses for copper</h3>
+Copper can be used as an alternative to iron to craft Rails, Pistons, tripwire hooks and stonecutters
+<h3>End Crystals</h3>
+The glass is replaced with amethyst shards
+<h3>Stone based items</h3>
+Endstone can now be used to craft stone tools, furnaces, etc. Basically stone based items that aren't types of stone themselves.
+<h3>Cyan Glass</h3>
+Smelt soul sand into cyan glass. There is no way to dye this glass any other color.
+<h3>Enchanting horse armor</h3>
+Use a smithing table to destroy a chestplate or leggings to transfer its enchantments to horse armor of the same material. Custom horse armor will loose any stat modifiers.
+<h3>Magma Cream</h3>
+You can no longer craft magma cream from slime balls and blaze powder. You can craft baked potatos from magma cream and raw potatos though.
+<h1>Misc</h1>
+<h3>Freeze immune wearables</h3>
+If you use the hat datapack to place certain items on your head, they will have the leather helmets behavior of keeping you warm in snow. Purely for fun. Carpets, beds and daylight sensors.
+<h3>Jungle Temple Dispensers</h3>
+They contain poison arrows.
