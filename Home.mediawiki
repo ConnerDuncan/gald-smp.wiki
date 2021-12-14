@@ -1,4 +1,3 @@
-<h1>Home</h1>
 <h3>Server Datapack</h3>
 Changes to vanilla features specifically for the smp.
 <ul>
