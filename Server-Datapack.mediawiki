@@ -1,0 +1,31 @@
+<h1>Server Datapack</h1>
+Changes to vanilla features specifically for the smp.
+<ul>
+<li>Blocks</li>
+<li>Silk Touch</li>
+<li>Recipes</li>
+<li>Items</li>
+<li>Misc</li>
+</ul>
+<hr>
+<h2>Blocks</h2>
+<h3>TNT</h3>
+Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken.
+<h3>Moss</h3>
+There are more blocks that moss can replace when grown; These blocks are soul sand and frosted ice.
+<h3>Grass Blocks</h3>
+When a grass block is destroyed by an explosion, it will always drop dirt (normally a % chance). Therefore, you will always have enough to cover a creeper hole.
+<h3>Dragon Immune</h3>
+There are additional blocks the dragon cannot destroy
+<ul>
+  <li>Most blocks made from iron</li>
+  <li>Living Coral Blocks</li>
+  <li>Redstone dust, torch, repeater, comparator</li>
+  <li>Shulker Boxes</li>
+  <li>Purpur blocks</li>
+  <li>Endstone blocks</li>
+  <li>Twipwire & hooks</li>
+  <li>Rails</li>
+  <li>Netherite, ancient debris, </li>
+
+</ul>
