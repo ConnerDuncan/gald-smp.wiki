@@ -21,14 +21,14 @@ Features added by datapacks. Some have been adjusted for the SMP.
 <ul>
 <!-- <li></li> -->
 <li><a href="https://www.planetminecraft.com/data-pack/infiltrating-the-stronghold/">Infiltrating the Stronghold</a></li>
-<li><a href="">Hoofboots</a>(https://www.planetminecraft.com/data-pack/hoofboots/)</li>
-<li><a href="">Horses of Rohan</a>(https://www.planetminecraft.com/data-pack/horses-of-rohan-travel-upgrades-for-horses/)</li>
-<li><a href="">Better Ocean Ruins</a>(https://www.planetminecraft.com/data-pack/1-14-better-ocean-ruins-datapack/) [Modified]</li>
-<li><a href="">Better Ruined Portals</a>(https://www.planetminecraft.com/data-pack/better-ruined-portals/) [Modified]</li>
-<li><a href="">Improved Desert Villages</a>(https://www.planetminecraft.com/data-pack/1-14-x-improved-desert-village-datapack/)</li>
-<li><a href="">Illager Fortress</a>(https://www.planetminecraft.com/data-pack/illager-fortresses-datapack-for-minecraft-1-14/)</li>
-<li><a href="">Improved Villages</a>(https://www.planetminecraft.com/data-pack/1-14-improved-plains-village-structures-datapack/)</li>
-<li><a href="">Outposts</a>(https://www.planetminecraft.com/data-pack/1-14-outpost-structures-datapack/)</li>
-<li><a href="">Player Head Drops</a>(https://vanillatweaks.net/picker/datapacks/)</li>
-<li><a href="">Ships out on the ocean</a>(https://www.planetminecraft.com/data-pack/ships-out-on-the-oceans/) [Modified. Also nerfed trades]</li>
+<li><a href="https://www.planetminecraft.com/data-pack/hoofboots/">Hoofboots</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/horses-of-rohan-travel-upgrades-for-horses/">Horses of Rohan</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/1-14-better-ocean-ruins-datapack/">Better Ocean Ruins</a> [Modified]</li>
+<li><a href="https://www.planetminecraft.com/data-pack/better-ruined-portals/">Better Ruined Portals</a> [Modified]</li>
+<li><a href="https://www.planetminecraft.com/data-pack/1-14-x-improved-desert-village-datapack/">Improved Desert Villages</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/illager-fortresses-datapack-for-minecraft-1-14/">Illager Fortress</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/1-14-improved-plains-village-structures-datapack/">Improved Villages</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/1-14-outpost-structures-datapack/">Outposts</a></li>
+<li><a href="https://vanillatweaks.net/picker/datapacks/">Player Head Drops</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/ships-out-on-the-oceans/">Ships out on the ocean</a> [Modified. Also nerfed trades]</li>
 </ul>
