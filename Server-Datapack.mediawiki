@@ -78,6 +78,6 @@ Use a smithing table to destroy a chestplate or leggings to transfer its enchant
 You can no longer craft magma cream from slime balls and blaze powder. You can craft baked potatos from magma cream and raw potatos though.
 <h1>Misc</h1>
 <h3>Freeze immune wearables</h3>
-If you use the hat datapack to place certain items on your head, they will have the leather helmets behavior of keeping you warm in snow. Purely for fun. Carpets, beds and daylight sensors.
+If you use the hat datapack to place certain items on your head, they will have the leather helmets behavior of keeping you from freezing in powder snow. Purely for fun. Carpets, beds and daylight sensors.
 <h3>Jungle Temple Dispensers</h3>
 They contain poison arrows.
