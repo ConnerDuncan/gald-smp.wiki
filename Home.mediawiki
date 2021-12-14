@@ -1,9 +1,21 @@
-<h1>Home</h1><br/>
-<h3>Datapacks</h3><br/>
+<h1>Home</h1>
+<h3>Datapacks</h3>
 Note that some datapacks have been modified for the smp
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<!-- <li></li> -->
+<li>Infiltrating the Stronghold</li>
+<li>Hoofboots</li>
+<li>Horses of Rohan</li>
+<li>Hats!</li>
+<li>gald smp tweaks</li>
+<li>gald smp TS tweaks</li>
+<li>Ocean Structures [Modified]</li>
+<li>Better Ruined Portals [Modified]</li>
+<li>Desert Village</li>
+<li>Creeper Hole Fix</li>
+<li>Illager Fortress</li>
+<li>Improved Villages</li>
+<li>Outpost</li>
+<li>Player Head Drops</li>
+<li>Ships [Modified]</li>
 </ul>
