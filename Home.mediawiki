@@ -23,7 +23,7 @@ by Devon's Desk<br>
 </ul>
 
 <h2>Other Datapacks</h2>
-By various people
+By various people<br>
 Features added by datapacks. Some have been adjusted for the SMP.
 <ul>
 <!-- <li></li> -->
