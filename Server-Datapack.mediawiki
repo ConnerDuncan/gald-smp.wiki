@@ -32,7 +32,7 @@ There are additional blocks the dragon cannot destroy
   <li>Diamond Block, Jukebox</li>
 </ul>
 <h3>Tripwire Hook</h3>
-Now climbable and can hook leash onto it.
+Now climbable and you can hook leashes onto them.
 <h3>Splash Redstone</h3>
 Splash water bottles interact with some redstone based blocks. Redstone lamps can be unlit by splash water bottles despite being powered until its next block update. Will effect a surface of redstone lamps in a plus shape. Redstone torches will flick off for one tick when splashed with a splash water bottle. The splash water bottles are the only way to prematurely unlight redstone ore.
 <h3>Redstone Constants</h3>
