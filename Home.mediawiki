@@ -8,7 +8,7 @@ Changes to vanilla features specifically for the smp.
 <li>Misc</li>
 </ul>
 
-<h2>TS tweaks</h2>
+<h2><a href="https://github.com/Archivalist/gald-smp/wiki/Server-Datapack">TS tweaks</a></h2>
 Small changes to True Survival
 <ul>
 <li>Dragon Drops</li>
