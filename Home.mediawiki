@@ -1,1 +1,9 @@
-Welcome to the gald-smp wiki!
+<h1>Home</h1><br/>
+<h3>Datapacks</h3><br/>
+Note that some datapacks have been modified for the smp
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
