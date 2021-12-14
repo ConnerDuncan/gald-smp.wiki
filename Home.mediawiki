@@ -20,7 +20,7 @@ Small changes to True Survival
 Features added by datapacks. Some have been adjusted for the SMP.
 <ul>
 <!-- <li></li> -->
-<li>[Infiltrating the Stronghold](https://www.planetminecraft.com/data-pack/infiltrating-the-stronghold/)</li>
+<li><a href="https://www.planetminecraft.com/data-pack/infiltrating-the-stronghold/">Infiltrating the Stronghold</a></li>
 <li>[Hoofboots](https://www.planetminecraft.com/data-pack/hoofboots/)</li>
 <li>[Horses of Rohan](https://www.planetminecraft.com/data-pack/horses-of-rohan-travel-upgrades-for-horses/)</li>
 <li>[Better Ocean Ruins](https://www.planetminecraft.com/data-pack/1-14-better-ocean-ruins-datapack/) [Modified]</li>
