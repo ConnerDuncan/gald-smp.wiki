@@ -54,7 +54,6 @@ In the end dimension, fire will not burn out on any type of ice blocks.
 Fire on spawners will instead be soul fire.
 <h3>TNT</h3>
 Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken, just like classic TNT.
-<hr>
 <h1>Silk Touch</h1>
 <h3>Chorus Plant</h3>
 Allows obtaining chorus plant as an item.
@@ -64,7 +63,6 @@ Their current state will be saved in the item.
 Silk touching weighted pressure plates will retain their level and output strength. When placed, entities do not interact with them or change their signal. They will not change even if an entity walks on or off of it. Essentially, it acts as signal strength constant for whatever signal strength you set it to by weighing it down before silk touching it.
 <h3>Pressure Plates & Buttons</h3>
 If it is pressed when silk touched, you will get a perma-pressed item. When placed, it will stay pressed no-matter what.
-<hr>
 <h1>Recipes</h1>
 <h3>Uses for copper</h3>
 Copper can be used as an alternative to iron to craft Rails, Pistons, tripwire hooks and stonecutters
