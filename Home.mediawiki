@@ -1,6 +1,6 @@
 <h2>Server Datapack</h2>
 Changes to vanilla features specifically for the smp.
-<ul>
+ <ul>
 <li>Blocks</li>
 <li>Silk Touch</li>
 <li>Recipes</li>
@@ -15,7 +15,7 @@ Small changes to True Survival
 </ul>
 
 <h2>True Survival</h2>
- by Devon's Desk
+by Devon's Desk
 <a href="https://truesurvivalmc.weebly.com/wiki.html">Wiki</a><br/>
 <a href="https://www.planetminecraft.com/data-pack/true-survival-a-hardcore-minecraft-experience">datapack</a>
 
