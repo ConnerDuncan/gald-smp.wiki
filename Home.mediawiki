@@ -1,4 +1,4 @@
-<h2>Server Datapack</h2>
+<h2><a href="#">Server Datapack</a></h2>
 By Galdeveer<br/>
 Changes to vanilla features specifically for the smp.
 <ul>
