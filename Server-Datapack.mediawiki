@@ -8,7 +8,7 @@ Changes to vanilla features specifically for the smp.
 <li>Misc</li>
 </ul>
 <hr>
-<h2>Blocks</h2>
+<h1>Blocks</h1>
 <h3>Moss</h3>
 Moss can replace soul sand and frosted ice when bonemealed.
 <h3>Grass Blocks</h3>
@@ -46,8 +46,6 @@ Hoglins are also repelled by crying obsideon, the dragon egg, and the dragon hea
 Wool is extra flammable in the nether. Basically, wool is flammable like normal, but fire doesn't have a chance to burn out while it is on it.
 <h3>Cocoa Beans</h3>
 Cocoa Beans can be placed on any block that looks like a face.
-<h3>Mushrooms</h3>
-Mushrooms can always be grown on endstone. Might remove this due to the end's natural darkness.
 <h3>Saplings (overworld & nether)</h3>
 Saplings aren't broken by water and can be bonemealed underwater to grow trees.
 <h3>Ice Blocks</h3>
@@ -56,3 +54,5 @@ In the end dimension, fire will not burn out on any type of ice blocks.
 Fire on spawners will instead be soul fire.
 <h3>TNT</h3>
 Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken.
+<hr/>
+<h1>Silk Touch</h1>
