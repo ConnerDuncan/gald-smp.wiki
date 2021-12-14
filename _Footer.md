@@ -1,0 +1,1 @@
+<div style="text-align: center">Events Wednesdays at 3pm PST</div>
