@@ -9,23 +9,50 @@ Changes to vanilla features specifically for the smp.
 </ul>
 <hr>
 <h2>Blocks</h2>
-<h3>TNT</h3>
-Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken.
 <h3>Moss</h3>
-There are more blocks that moss can replace when grown; These blocks are soul sand and frosted ice.
+Moss can replace soul sand and frosted ice when bonemealed.
 <h3>Grass Blocks</h3>
 When a grass block is destroyed by an explosion, it will always drop dirt (normally a % chance). Therefore, you will always have enough to cover a creeper hole.
 <h3>Dragon Immune</h3>
 There are additional blocks the dragon cannot destroy
 <ul>
-  <li>Most blocks made from iron</li>
+  <li>Most blocks made from a significant amount of iron</li>
   <li>Living Coral Blocks</li>
   <li>Redstone dust, torch, repeater, comparator</li>
   <li>Shulker Boxes</li>
-  <li>Purpur blocks</li>
+  <li>Purpur blocks & end rods</li>
   <li>Endstone blocks</li>
-  <li>Twipwire & hooks</li>
-  <li>Rails</li>
-  <li>Netherite, ancient debris, </li>
-
+  <li>Tripwire & hook</li>
+  <li>Netherite, ancient debris, lodestone</li>
+  <li>Enchanting Table, Respawn Anchor</li>
+  <li>Dragon Egg, Dragon head</li>
+  <li>Banners</li>
+  <li>Beacon</li>
+  <li>Chorus Plant</li>
+  <li>Diamond Block, Jukebox</li>
 </ul>
+<h3>Tripwire Hook</h3>
+Now climbable and can hook leash onto it.
+<h3>Redstone</h3>
+Splash water bottles interact with some redstone based blocks. Redstone lamps can be unlit by splash water bottles despite being powered until its next block update. Will effect a surface of redstone lamps in a plus shape. Redstone torches will flick off for one tick when splashed with a splash water bottle. The splash water bottles are the only way to prematurely unlight redstone ore.
+<h3>Fire</h3>
+Bees can now douse fire with pollen because lols. Only progresses fire towards extinguishing slightly, meaning it would take a few times for it to extinguish.
+Minecarts can be dispensed directly into fire so you can make tnt minecart geysers XD.
+<h3>Chorus Flowers</h3>
+Bees can get pollen from them, but will not grow them.
+<h3>Hoglin Repellent</h3>
+Hoglins are also repelled by crying obsideon, the dragon egg, and the dragon head (placed not worn).
+<h3>Wool</h3>
+Wool is extra flammable in the nether. Basically, wool is flammable like normal, but fire doesn't have a chance to burn out while it is on it.
+<h3>Cocoa Beans</h3>
+Cocoa Beans can be placed on any block that looks like a face.
+<h3>Mushrooms</h3>
+Mushrooms can always be grown on endstone. Might remove this due to the end's natural darkness.
+<h3>Saplings (overworld & nether)</h3>
+Saplings aren't broken by water and can be bonemealed underwater to grow trees.
+<h3>Ice Blocks</h3>
+In the end dimension, fire will not burn out on any type of ice blocks.
+<h3>Soul Fire</h3>
+Fire on spawners will instead be soul fire.
+<h3>TNT</h3>
+Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken.
