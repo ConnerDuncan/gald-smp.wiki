@@ -8,13 +8,14 @@ Changes to vanilla features specifically for the smp.
 <li>Items</li>
 <li>Misc</li>
 </ul>
-
+<br/>
 <h3>TS tweaks</h3>
 Small changes to True Survival
 <ul>
 <li>Dragon Drops</li>
 <li>Additonal Dragonfruit Recipe</li>
 </ul>
+<br/>
 
 <h3>External Datapacks</h3>
 Features added by datapacks. Some have been adjusted for the SMP.
