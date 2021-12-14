@@ -4,7 +4,6 @@ Changes to vanilla features specifically for the smp.
 <li>Blocks</li>
 <li>Silk Touch</li>
 <li>Recipes</li>
-<li>Items</li>
 <li>Misc</li>
 </ul>
 <br/>
