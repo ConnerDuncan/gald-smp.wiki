@@ -16,7 +16,11 @@ Small changes to True Survival
 </ul>
 <br>
 
-<h2>External Datapacks</h2>
+<h2>True Survival</h2>
+<a href="https://truesurvivalmc.weebly.com/wiki.html">Wiki</a><br/>
+<a href="https://www.planetminecraft.com/data-pack/true-survival-a-hardcore-minecraft-experience">datapack</a>
+
+<h2>Other Datapacks</h2>
 Features added by datapacks. Some have been adjusted for the SMP.
 <ul>
 <!-- <li></li> -->
