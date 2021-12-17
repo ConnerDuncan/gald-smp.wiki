@@ -36,8 +36,8 @@ Splash water bottles interact with some redstone based blocks. Redstone lamps ca
 <h3>Redstone Constants</h3>
 See <i>Silk Touch</i>
 <h3>Fire</h3>
-Bees can now douse fire with pollen because lols. Only progresses fire towards extinguishing slightly, meaning it would take a few times for it to extinguish.
-Minecarts can be dispensed directly into fire so you can make tnt minecart geysers XD.
+Bees can now decay fire with pollen. This is a slow process, meaning you will likely only notice it on fire that would normally burn forever.
+Fire has some properties of rails, such as not being destroyed by tnt minecarts and being able to dispense the minecart directly onto it.
 <h3>Chorus Flowers & Chorus Plant</h3>
 Bees can get pollen from them, but will not grow them.
 <h3>Hoglin Repellent</h3>
@@ -65,7 +65,7 @@ Silk touching weighted pressure plates will retain their level and output streng
 If it is pressed when silk touched, you will get a perma-pressed item. When placed, it will stay pressed no-matter what.
 <h1>Recipes</h1>
 <h3>Uses for copper</h3>
-Copper can be used as an alternative to iron to craft Rails, Pistons, tripwire hooks and stonecutters
+Copper can be used as an alternative to iron to craft Rails, Minecarts, Pistons, tripwire hooks and stonecutters.
 <h3>End Crystals</h3>
 The glass is replaced with amethyst shards
 <h3>Stone based items</h3>
@@ -78,6 +78,6 @@ Use a smithing table to destroy a chestplate or leggings to transfer its enchant
 You can no longer craft magma cream from slime balls and blaze powder. You can craft baked potatos from magma cream and raw potatos though.
 <h1>Misc</h1>
 <h3>Freeze immune wearables</h3>
-If you use the hat datapack to place certain items on your head, they will have the leather helmets behavior of keeping you from freezing in powder snow. Purely for fun. Carpets, beds and daylight sensors.
+If you use the hat datapack to place certain items on your head, they will have the leather helmets behavior of keeping you from freezing in powder snow. Purely for fun because they look like scarfs. Carpets, beds and daylight sensors.
 <h3>Jungle Temple Dispensers</h3>
 They contain poison arrows.
