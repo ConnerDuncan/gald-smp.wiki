@@ -41,7 +41,7 @@ Minecarts can be dispensed directly into fire so you can make tnt minecart geyse
 <h3>Chorus Flowers & Chorus Plant</h3>
 Bees can get pollen from them, but will not grow them.
 <h3>Hoglin Repellent</h3>
-Hoglins are also repelled by crying obsideon, the dragon egg, and the dragon head (placed not worn).
+Hoglins are also repelled by crying obsideon, the dragon egg, and dragon heads (placed not worn).
 <h3>Wool</h3>
 Wool is extra flammable in the nether. Basically, wool is flammable like normal, but fire doesn't have a chance to burn out while it is on it.
 <h3>Cocoa Beans</h3>
