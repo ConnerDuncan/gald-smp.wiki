@@ -39,4 +39,5 @@ Features added by datapacks. Some have been adjusted for the SMP.
 <li><a href="https://www.planetminecraft.com/data-pack/1-14-outpost-structures-datapack/">Outposts</a></li>
 <li><a href="https://vanillatweaks.net/picker/datapacks/">Player Head Drops</a></li>
 <li><a href="https://www.planetminecraft.com/data-pack/ships-out-on-the-oceans/">Ships out on the ocean</a> [Modified] (Also nerfed trades)</li>
+<li><a href="https://vanillatweaks.net/picker/datapacks/">Wandering Trades</li>
 </ul>
