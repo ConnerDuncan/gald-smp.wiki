@@ -3,7 +3,8 @@ Changes to vanilla features specifically for the smp.
 <li>Blocks</li>
 <li>Silk Touch</li>
 <li>Recipes</li>
-<li>Misc</li>
+<li>Hat Command</li>
+<li>Loot</li>
 </ul>
 <hr>
 <h1>Blocks</h1>
