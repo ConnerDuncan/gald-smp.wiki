@@ -3,21 +3,22 @@ Changes to vanilla features specifically for the smp.
 <li>Blocks</li>
 <li>Silk Touch</li>
 <li>Recipes</li>
-<li>Hat Command</li>
+<li>Hats</li>
+<li>Smithchanting</li>
 <li>Loot</li>
 </ul>
 <hr>
 <h1>Blocks</h1>
 <h3>Moss</h3>
-Moss can replace soul sand, frosted ice, and endstone when bonemealed.
+Moss can also replace frosted ice, soul sand, and endstone.<br/>Use it with frost walker to drain bodies of water; use it in soul sand valleys to make the terrain easier to traverse or to terraform the end dimension and add some variety.
 <h3>Grass Blocks</h3>
-When a grass block is destroyed by an explosion, it will always drop dirt (normally a % chance). Therefore, you will always have enough to cover a creeper hole.
+When a grass block is destroyed by an explosion, it will always drop dirt so that you always have enough to patch the hole.
 <h3>Dragon Immune</h3>
 There are additional blocks the dragon cannot destroy
 <ul>
-  <li>Most blocks made from a significant amount of iron</li>
+  <li>Most blocks made from iron (ignores some blocks that require too little iron)</li>
   <li>Living Coral Blocks</li>
-  <li>Redstone dust, torch, repeater, comparator</li>
+  <li>Redstone dust, torch, repeater, comparator, hopper, rails, heavy weighted pressure plates, tripwire, tripwire hook. (Note that certain redstone components are missing)</li>
   <li>Shulker Boxes</li>
   <li>Purpur blocks & end rods</li>
   <li>Endstone blocks</li>
@@ -37,18 +38,19 @@ Splash water bottles interact with some redstone based blocks. Redstone lamps ca
 <h3>Redstone Constants</h3>
 See <i>Silk Touch</i>
 <h3>Fire</h3>
-Bees can now decay fire with pollen. This is a slow process, meaning you will likely only notice it on fire that would normally burn forever.
-Fire has some properties of rails, such as not being destroyed by tnt minecarts and being able to dispense the minecart directly onto it.
+<li>Should I remove these?</li>
+Bees can now decay normal fire by one stage with pollen. This is barely noticeable on most of the time, unless there is fire nearby that is on blocks where it normally wouldn't burn out. This is especially noticeable in the nether.
+Normal Fire has some properties of rails. A tnt minecart that explodes will not destroy the fire or the block it is on and minecarts can be dispensed directly into it. Essentially it is like an activator rail but slightly different. 
 <h3>Chorus Flowers & Chorus Plant</h3>
-Bees can get pollen from them, but will not grow them.
+Bees can get pollen from them, but will not grow them since it could damage them.
 <h3>Hoglin Repellent</h3>
 Hoglins are also repelled by crying obsideon, the dragon egg, and dragon heads (placed not worn).
 <h3>Wool</h3>
-Wool is extra flammable in the nether. Basically, wool is flammable like normal, but fire doesn't have a chance to burn out while it is on it.
+Normally, fire can die out before it destroys a flammable block its on. In the nether fire will not die out while on wool, meaning it is extra flammable in the nether.
 <h3>Cocoa Beans</h3>
 Cocoa Beans can be placed on any block that looks like a face.
 <h3>Saplings (overworld & nether)</h3>
-Saplings aren't broken by water and can be bonemealed underwater to grow trees.
+Saplings and nether fungus aren't broken by water. They will only grow into trees if the tree would reach the air above the water or they are bonemealed.
 <h3>Ice Blocks</h3>
 In the end dimension, fire will not burn out on any type of ice blocks.
 <h3>Soul Fire</h3>
@@ -66,19 +68,27 @@ Silk touching weighted pressure plates will retain their level and output streng
 If it is pressed when silk touched, you will get a perma-pressed item. When placed, it will stay pressed no-matter what.
 <h1>Recipes</h1>
 <h3>Uses for copper</h3>
-Copper can be used as an alternative to iron to craft Rails, Minecarts, Pistons, tripwire hooks and stonecutters.
+Copper can be used as an alternative to iron to craft Rails, Minecarts, Pistons and tripwire hooks.
 <h3>End Crystals</h3>
 The glass is replaced with amethyst shards
 <h3>Stone based items</h3>
 Endstone can now be used to craft stone tools, furnaces, etc. Basically stone based items that aren't types of stone themselves.
 <h3>Cyan Glass</h3>
 Smelt soul sand into cyan glass. There is no way to dye this glass any other color.
-<h3>Enchanting horse armor</h3>
-Use a smithing table to destroy a chestplate or leggings to transfer its enchantments to horse armor of the same material. Custom horse armor will loose any stat modifiers.
 <h3>Magma Cream</h3>
-You can no longer craft magma cream from slime balls and blaze powder. You can craft baked potatos from magma cream and raw potatos though.
-<h1>Misc</h1>
+You can no longer craft magma cream from slime balls and blaze powder. You can craft baked potatoes from magma cream and raw potatoes though.
+<h3>Note blocks</h3>
+Phantom membrane can be used as a substitute for redstone in the note block recipe.
+<h1>Hats</h1>
+<h3>Wear any item on your head</h3>
+Hold any item in your hand and type <i>/trigger equip_hat</i><br/>If your helmet slot is empty, the item in your hand will be equipped as a hat. Hats cannot be used at the same time as helmets. 
 <h3>Freeze immune wearables</h3>
-If you use the hat datapack to place certain items on your head, they will have the leather helmets behavior of keeping you from freezing in powder snow. Purely for fun because they look like scarfs. Carpets, beds and daylight sensors.
+Some hats will behave like leather helmets and keep you from freezing in powder snow. These items are beds, carpets and the daylight sensor.
+<h1>Smithchanting</h1>
+<h3>Enchanting horse armor</h3>
+Use a smithing table to transfer the enchantments from a chestplate or leggings to horse armor of the same material. This destroys the chestplate or leggings. Custom horse armor will loose any stat modifiers.
+<h3>Enchanting heads and skulls</h3>
+Use a smithing table to transfer the enchantments from a leather helmet to any head or skull. This will destroy the leather helmet in the process. A workaround recipe has been added to make it possible to smithchant a player head without clearing its skin. You can smith the data from a player head onto a leather helmet. Then, when you smith the leather helmet with a player head it will use the skin stored in the leather helmet.  
+<h1>Loot</h1>
 <h3>Jungle Temple Dispensers</h3>
-They contain poison arrows.
+They contain poison arrows instead of normal arrows.
