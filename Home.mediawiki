@@ -5,7 +5,8 @@ Changes to vanilla features specifically for the smp.
 <li>Blocks</li>
 <li>Silk Touch</li>
 <li>Recipes</li>
-<li>Misc</li>
+<li>Hat Command</li>
+<li>loot</li>
 </ul>
 
 <h2><a href="https://github.com/Archivalist/gald-smp/wiki/TS-Tweaks">TS Tweaks</a></h2>
