@@ -38,9 +38,9 @@ Splash water bottles interact with some redstone based blocks. Redstone lamps ca
 <h3>Redstone Constants</h3>
 See <i>Silk Touch</i>
 <h3>Fire</h3>
-<li>Should I remove these?</li>
+<li>Should I remove these? </li>
 Bees can now decay normal fire by one stage with pollen. This is barely noticeable on most of the time, unless there is fire nearby that is on blocks where it normally wouldn't burn out. This is especially noticeable in the nether.
-Normal Fire has some properties of rails. A tnt minecart that explodes will not destroy the fire or the block it is on and minecarts can be dispensed directly into it. Essentially it is like an activator rail but slightly different. 
+Normal Fire has some properties of rails. A tnt minecart that explodes will not destroy the fire or the block it is on and minecarts can be dispensed/placed directly into it. Essentially it allows you to use it like a different type of activator rail with tnt minecarts. 
 <h3>Chorus Flowers & Chorus Plant</h3>
 Bees can get pollen from them, but will not grow them since it could damage them.
 <h3>Hoglin Repellent</h3>
@@ -48,7 +48,9 @@ Hoglins are also repelled by crying obsideon, the dragon egg, and dragon heads (
 <h3>Wool</h3>
 Normally, fire can die out before it destroys a flammable block its on. In the nether fire will not die out while on wool, meaning it is extra flammable in the nether.
 <h3>Cocoa Beans</h3>
-Cocoa Beans can be placed on any block that looks like a face.
+Cocoa Beans can be placed on any block that looks like a face. Additionally, they can be placed on jungle trapdoors, jungle doors, and jungle fences. Jungle fences connect to cocoa beans. As a side effect, you can leash leads to cocoa beans. Nothing prevents placing cocoa beans in a way that doesn't properly line up with a door or trapdoor. Very cursed; much bean.
+<h3>Chains</h3>
+Netherbrick fences connect to chains. This will occur regardless of whether the chain is going the right direction to connect to the fence. As a side effect, leads can be leashed to chains. 
 <h3>Saplings (overworld & nether)</h3>
 Saplings and nether fungus aren't broken by water. They will only grow into trees if the tree would reach the air above the water or they are bonemealed.
 <h3>Ice Blocks</h3>
@@ -57,6 +59,13 @@ In the end dimension, fire will not burn out on any type of ice blocks.
 Fire on spawners will instead be soul fire.
 <h3>TNT</h3>
 Breaking TNT while it is adjacent to fire will drop unstable TNT. This variant of TNT will ignite instead of dropping when broken, just like classic TNT.
+<h3>Infested Blocks</h3>
+Infested blocks compromise rails. Minecarts will ignore any rails that are on top of infested blocks. As a side effect, they get minecart placement functionality and resistance to explosions caused by tnt minecarts. Glitches are fun aren't they.
+<h3>Nether Portal Block (the purple part)</h3>
+Nether portals are broken by splash water bottles, but only when they splash out their contents. This means you can throw a splash water bottle through a nether portal sending it to the other dimension and break the portal on the opposite side>
+<h3>Chorus Plant</h3>
+This refers to the stem of the chorus plant. Splash water bottles break it. Blocks with gravity cannot be supported by it. This is not like how torches break falling blocks. Unlike torches, it cannot support blocks that have gravity even if it is in block form. Any block (that can fall) placed or pushed directly above it will start to fall despite there being a block under it. It will then break when it comes in contact with the chorus plants hitbox. Nether portals cannot be obstructed by chorus plant. It will simply destroy any chorus plant in the way when the portal is activated.
+
 <h1>Silk Touch</h1>
 <h3>Chorus Plant</h3>
 Allows obtaining chorus plant as an item.
