@@ -38,7 +38,7 @@ Splash water bottles interact with some redstone based blocks. Redstone lamps ca
 <h3>Redstone Constants</h3>
 See <i>Silk Touch</i>
 <h3>Fire</h3>
-<li>Should I remove these? </li>
+<i>Should I remove the weird stuff added for fire?</i>
 Bees can now decay normal fire by one stage with pollen. This is barely noticeable on most of the time, unless there is fire nearby that is on blocks where it normally wouldn't burn out. This is especially noticeable in the nether.
 Normal Fire has some properties of rails. A tnt minecart that explodes will not destroy the fire or the block it is on and minecarts can be dispensed/placed directly into it. Essentially it allows you to use it like a different type of activator rail with tnt minecarts. 
 <h3>Chorus Flowers & Chorus Plant</h3>
