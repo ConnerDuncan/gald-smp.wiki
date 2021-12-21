@@ -21,14 +21,14 @@ Small changes to True Survival
 by Devon's Desk<br>
 <ul>
 <li><a href="https://truesurvivalmc.weebly.com/wiki.html">Wiki</a></li>
-<li><a href="https://www.planetminecraft.com/data-pack/true-survival-a-hardcore-minecraft-experience">datapack</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/true-survival-a-hardcore-minecraft-experience">Datapack</a></li>
 </ul>
 
 <h2><a href="https://github.com/HingeDH/manic-public/wiki/Items">Manic</a></h2>
 by Nia<br>
 <ul>
 <li><a href="https://github.com/HingeDH/manic-public/wiki/Items">Wiki</a></li>
-<li><a href="https://www.planetminecraft.com/data-pack/manic-5338125/">datapack</a></li>
+<li><a href="https://www.planetminecraft.com/data-pack/manic-5338125/">Datapack</a></li>
 </ul>
 
 <h2>Other Datapacks</h2>
