@@ -87,7 +87,7 @@ Smelt soul sand into cyan glass. There is no way to dye this glass any other col
 <h3>Magma Cream</h3>
 You can no longer craft magma cream from slime balls and blaze powder. You can craft baked potatoes from magma cream and raw potatoes though.
 <h3>Note blocks</h3>
-Phantom membrane can be used as a substitute for redstone in the note block recipe.
+Phantom membrane can be used to substitute redstone in the note block recipe.
 <h1>Hats</h1>
 <h3>Wear any item on your head</h3>
 Hold any item in your hand and type <i>/trigger equip_hat</i><br/>If your helmet slot is empty, the item in your hand will be equipped as a hat. Hats cannot be used at the same time as helmets. 
