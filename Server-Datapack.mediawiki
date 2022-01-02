@@ -6,6 +6,7 @@ Changes to vanilla features specifically for the smp.
 <li>Hats</li>
 <li>Smithchanting</li>
 <li>Loot</li>
+<li>End Crystals</li>
 </ul>
 <hr>
 <h1>Blocks</h1>
@@ -101,3 +102,12 @@ Use a smithing table to transfer the enchantments from a leather helmet to any h
 <h1>Loot</h1>
 <h3>Jungle Temple Dispensers</h3>
 They contain poison arrows instead of normal arrows.
+<h3>Purpur Shackles</h3>
+See <i>TS Tweaks</i> page.
+<h1>End Crystals</h1>
+<h3>Channeling</h3>
+Hit a target with a channeling trident to cause the nearest end crystal to target its beam at that channeling trident. The beam will stay pointed at those coordinates the trident was at when it hit the target regardless of moving the target, end crystal, trident, etc. There is a limit on how far the end crystal can detect the trident, but once the beam has been set up there is no maximum on how far it can go. (Meaning to make the beam longer range you need to move the end crystal after channeling its beam. End Crystals suggested.)
+<h3>Programming End Gateways</h3>
+If an end crystal is directly above the top piece of bedrock on top of an end gateway, then right clicking the end crystal with a chorus fruit will change the teleportation location of the end gateway to be the same as the coordinates the end crystal's beam is pointed at. This spends the chorus fruit you right clicked with and causes the end gateway to activate its beam to indicate its been updated. Be careful since it treats the end crystal closest to you instead of the one you right clicked (I suggest making the end crystal and channeling its beam where you want the end gateway to teleport to, then use a flying machine to push the end crystal to the location of the end gateway you are going to use).
+<h3>Bells</h3>
+Ring a bell manually (right clicking it) to toggle whether the nearest end crystal is glowing (Lasts forever). This includes the beam of the end crystal. 
