@@ -8,6 +8,7 @@ Changes to vanilla features specifically for the smp.
 <li>Hats</li>
 <li>Smithchanting</li>
 <li>loot</li>
+<li>End Crystals</li>
 </ul>
 
 <h2><a href="https://github.com/Archivalist/gald-smp/wiki/TS-Tweaks">TS Tweaks</a></h2>
