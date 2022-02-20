@@ -48,10 +48,6 @@ Features added by datapacks. Some have been adjusted for the SMP.
 <li><a href="https://vanillatweaks.net/picker/datapacks/">Player Head Drops</a></li>
 <li><a href="https://www.planetminecraft.com/data-pack/ships-out-on-the-oceans/">Ships out on the ocean</a> [Modified] (nerfed trades, etc.)</li>
 <li><a href="https://vanillatweaks.net/picker/datapacks/">Wandering Trades</a> [Modified]</li>
-</ul>
-<h2>Temporarily Removed</h2>
-These datapacks have been removed until updates are made to the server so it can more easily handle it.
-<ul>
-  <li><a href="https://www.planetminecraft.com/data-pack/infiltrating-the-stronghold/">Infiltrating the Stronghold</a></li>
-  <li>Soul Poes</li>
+<li><a href="https://www.planetminecraft.com/data-pack/infiltrating-the-stronghold/">Infiltrating the Stronghold</a></li>
+<li>Soul Poes</li>
 </ul>
