@@ -33,7 +33,7 @@ There are additional blocks the dragon cannot destroy
   <li>Diamond Block, Jukebox</li>
 </ul>
 <h3>Tripwire Hook</h3>
-Now climbable and you can hook leashes onto them.
+You can hook leashes onto them (Must have a lead in hand).
 <h3>Splash Redstone</h3>
 Splash water bottles interact with some redstone based blocks. Redstone lamps can be unlit by splash water bottles despite being powered until its next block update. Will effect a surface of redstone lamps in a plus shape. Redstone torches will flick off for one tick when splashed with a splash water bottle. The splash water bottles are the only way to prematurely unlight redstone ore.
 <h3>Redstone Constants</h3>
@@ -51,11 +51,11 @@ Normally, fire can die out before it destroys a flammable block its on. In the n
 <h3>Cocoa Beans</h3>
 Cocoa Beans can be placed on any block that looks like a face. Additionally, they can be placed on jungle trapdoors, jungle doors, and jungle fences. Jungle fences connect to cocoa beans. As a side effect, you can leash leads to cocoa beans. Nothing prevents placing cocoa beans in a way that doesn't properly line up with a door or trapdoor. Very cursed; much bean.
 <h3>Chains</h3>
-Netherbrick fences connect to chains. This will occur regardless of whether the chain is going the right direction to connect to the fence. As a side effect, leads can be leashed to chains. 
+Netherbrick fences connect to chains. This will occur regardless of whether the chain is going the right direction to connect to the fence. As a side effect, leads can be leashed to chains if your holding a lead. 
 <h3>Saplings (overworld & nether)</h3>
-Saplings and nether fungus aren't broken by water. They will only grow into trees if the tree would reach the air above the water or they are bonemealed.
+Saplings and nether fungus aren't broken by water. They will only grow into trees while underwater if the tree would reach the air above the water or they are bonemealed.
 <h3>Ice Blocks</h3>
-In the end dimension, fire will not burn out on any type of ice blocks.
+In the end dimension, fire will not burn out on any type of ice blocks (unless the ice melts).
 <h3>Soul Fire</h3>
 Fire on spawners will instead be soul fire.
 <h3>TNT</h3>
@@ -78,9 +78,9 @@ Silk touching weighted pressure plates will retain their level and output streng
 If it is pressed when silk touched, you will get a perma-pressed item. When placed, it will stay pressed no-matter what.
 <h1>Recipes</h1>
 <h3>Uses for copper</h3>
-Copper can be used as an alternative to iron to craft Rails, Minecarts, Pistons and tripwire hooks.
+Copper can be used as an alternative to iron to craft Pistons and tripwire hooks.
 <h3>End Crystals</h3>
-The glass is replaced with amethyst shards
+The glass in the recipe is replaced with amethyst shards
 <h3>Stone based items</h3>
 Endstone can now be used to craft stone tools, furnaces, etc. Basically stone based items that aren't types of stone themselves.
 <h3>Cyan Glass</h3>
